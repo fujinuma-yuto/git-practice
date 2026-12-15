@@ -1,2 +1,2 @@
 Hello Git
-WoW
+WoWGit practice on Mac
